@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#123A6B"/>
+      <stop offset="1" stop-color="#2C6BB0"/>
+    </linearGradient>
+  </defs>
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#4E8FD6"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#7FB3EC"/>
+
+  <!-- industry symbol: tower crane (engineering) -->
+  <g fill="#FFFFFF">
+    <!-- mast -->
+    <rect x="368" y="250" width="40" height="470" rx="6"/>
+    <!-- cross braces on mast -->
+    <rect x="388" y="330" width="112" height="16" rx="8" opacity="0.0"/>
+    <!-- jib (horizontal boom) -->
+    <rect x="300" y="248" width="470" height="36" rx="12"/>
+    <!-- counter jib + counterweight -->
+    <rect x="300" y="248" width="90" height="36" rx="12"/>
+    <rect x="286" y="284" width="66" height="46" rx="10"/>
+    <!-- cab -->
+    <rect x="408" y="284" width="56" height="44" rx="10"/>
+    <!-- hook cable + hook block -->
+    <rect x="706" y="284" width="12" height="180" rx="6"/>
+    <rect x="686" y="456" width="52" height="40" rx="10"/>
+  </g>
+  <!-- mast lattice lines -->
+  <g stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.85">
+    <path d="M368 360 L408 420 M408 360 L368 420"/>
+    <path d="M368 480 L408 540 M408 480 L368 540"/>
+    <path d="M368 600 L408 660 M408 600 L368 660"/>
+  </g>
+
+  <!-- data statistics bars (bidding data) -->
+  <g fill="#FFC44D">
+    <rect x="196" y="762" width="76" height="88" rx="12"/>
+    <rect x="300" y="726" width="76" height="124" rx="12"/>
+    <rect x="404" y="688" width="76" height="162" rx="12"/>
+    <rect x="508" y="662" width="76" height="188" rx="12"/>
+  </g>
+  <!-- trend arrow over bars -->
+  <path d="M212 748 L584 660" stroke="#FFC44D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M584 660 L548 656 M584 660 L576 692" stroke="#FFC44D" stroke-width="18" stroke-linecap="round" fill="none"/>
+
+  <!-- building skyline (engineering context) -->
+  <g fill="#8FC0F0">
+    <rect x="666" y="700" width="58" height="150" rx="8"/>
+    <rect x="736" y="742" width="58" height="108" rx="8"/>
+    <rect x="806" y="676" width="58" height="174" rx="8"/>
+  </g>
+</svg>
